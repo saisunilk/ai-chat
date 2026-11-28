@@ -16,8 +16,8 @@ const PORT = process.env.PORT || 3000;
 // Global middleware
 app.use(cors({
   origin: ["http://localhost:5173", "https://ai-chat-silk-five.vercel.app",
-    "https://ai-chat-git-main-sunils-projects-88217563.vercel.app/login",
-    "https://ai-chat-6jpmek5cm-sunils-projects-88217563.vercel.app/login"
+    "https://ai-chat-git-main-sunils-projects-88217563.vercel.app",
+    "https://ai-chat-6jpmek5cm-sunils-projects-88217563.vercel.app"
 
   ]
 }));
