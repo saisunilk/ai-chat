@@ -24,6 +24,12 @@ app.use(helmet());
 app.use("/api/auth", authRoutes);
 app.use("/api/chat", chatRoutes);
 app.use("/api", conversationRoutes);
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "AI Chat API is running"
+  });
+});
 
 // Global error handler — must be after routes
 app.use(errorHandler);
