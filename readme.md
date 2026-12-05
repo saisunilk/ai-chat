@@ -39,7 +39,7 @@ A full-stack AI chat application built with the MERN stack and Gemini API. Users
 
 ## Live Demo
 
-https://ai-chat-git-main-sunils-projects-88217563.vercel.app/login
+https://ai-chat-silk-five.vercel.app/login
 
 ## Author
 
